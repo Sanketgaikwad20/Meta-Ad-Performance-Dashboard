@@ -42,3 +42,7 @@ To analyze campaign performance, audience engagement, and conversion trends for 
 * Helped identify high-performing ad formats
 * Supported campaign scheduling optimization
 * Highlighted conversion funnel improvement opportunities
+
+# 6. Screenshot
+<img width="1000" height="529" alt="Meta Ad Performance Dashbord" src="https://github.com/user-attachments/assets/8e0ba19b-e9a2-4396-89fd-36041761fdb8" />
+
